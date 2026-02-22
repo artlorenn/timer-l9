@@ -1,0 +1,14 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Boss extends Model
+{
+    protected $fillable = [
+        'name',
+        'spawn_interval',
+        'last_spawn',
+    ];
+}
